@@ -1,0 +1,64 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libnetfilter_log",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.0.1-1",
+        "old": "1.0.1-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libnetfilter_log",
+        "old": "libnetfilter_log"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.0.1",
+        "old": "1.0.1"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 2,
+      "old_total": 2,
+      "removed": [],
+      "unchanged": [
+        "libnetfilter_log-1.0.1.tar.bz2",
+        "libnetfilter_log-sysheader.patch"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "466cae6ba0131d6a56607de771d27d552b4f74a2ca38aab04027e8c1ddd29ff0",
+      "exists_in_core": true,
+      "new_sha256": "466cae6ba0131d6a56607de771d27d552b4f74a2ca38aab04027e8c1ddd29ff0",
+      "old_lock_sha256": "466cae6ba0131d6a56607de771d27d552b4f74a2ca38aab04027e8c1ddd29ff0"
+    },
+    "spec_file": "libnetfilter_log.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libnetfilter_log",
+  "run_id": "20260427T175349Z"
+}

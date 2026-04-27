@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://netfilter.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "libnetfilter_log",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libnetfilter_log"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.0.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "466cae6ba0131d6a56607de771d27d552b4f74a2ca38aab04027e8c1ddd29ff0"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "7b30d1b65b442f7dcf49f9e8410ebf09aca3531b34b83d3ebdfce46b033f1f7b"
+        }
+      ],
+      "purl": "pkg:rpm/libnetfilter_log@1.0.1-1",
+      "type": "library",
+      "version": "1.0.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "74e0fe75753dba3ac114531b5e73240452c789a3f3adccf5c51217da1d933b21"
+        }
+      ],
+      "name": "libnetfilter_log-1.0.1.tar.bz2",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://netfilter.org/projects/libnetfilter_log/files/libnetfilter_log-1.0.1.tar.bz2"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libnetfilter_log-1.0.1.tar.bz2"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "abfe26779db069a75027821a36eb8a72c0272464d3963400f45958fd9bfa52cf"
+        }
+      ],
+      "name": "libnetfilter_log-sysheader.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/libnetfilter_log/raw/rawhide/f/libnetfilter_log-sysheader.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libnetfilter_log-sysheader.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://netfilter.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-only"
+          }
+        }
+      ],
+      "name": "libnetfilter_log",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libnetfilter_log"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.0.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "466cae6ba0131d6a56607de771d27d552b4f74a2ca38aab04027e8c1ddd29ff0"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "7b30d1b65b442f7dcf49f9e8410ebf09aca3531b34b83d3ebdfce46b033f1f7b"
+        }
+      ],
+      "purl": "pkg:rpm/libnetfilter_log@1.0.1-1",
+      "type": "library",
+      "version": "1.0.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

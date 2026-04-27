@@ -1,0 +1,54 @@
+{
+  "counts": {
+    "patches": 1,
+    "sources": 1,
+    "total": 2
+  },
+  "items": [
+    {
+      "dst_name": "libnetfilter_log-1.0.1.tar.bz2",
+      "gost12": "cf0a818386067a02b15f91c7b00a3ceb252aa9ecd2fd898d645d05383dd3d5dd",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libnetfilter_log-1.0.1.tar.bz2",
+      "remote_url": "http://netfilter.org/projects/libnetfilter_log/files/libnetfilter_log-1.0.1.tar.bz2",
+      "sha256": "74e0fe75753dba3ac114531b5e73240452c789a3f3adccf5c51217da1d933b21",
+      "size": 262545,
+      "token": "http://netfilter.org/projects/libnetfilter_log/files/libnetfilter_log-1.0.1.tar.bz2",
+      "wanted": "libnetfilter_log-1.0.1.tar.bz2"
+    },
+    {
+      "dst_name": "libnetfilter_log-sysheader.patch",
+      "gost12": "8064f404f6ed9a725a40a96b05c5742bda9d7936e9f9a30f0b4cb99e7ad88184",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "libnetfilter_log-sysheader.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/libnetfilter_log/raw/rawhide/f/libnetfilter_log-sysheader.patch",
+      "sha256": "abfe26779db069a75027821a36eb8a72c0272464d3963400f45958fd9bfa52cf",
+      "size": 5628,
+      "token": "https://src.fedoraproject.org/rpms/libnetfilter_log/raw/rawhide/f/libnetfilter_log-sysheader.patch",
+      "wanted": "libnetfilter_log-sysheader.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libnetfilter_log",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.0.1-1",
+    "name": "libnetfilter_log",
+    "release": "1",
+    "version": "1.0.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libnetfilter_log.spec",
+    "gost12": "64a7f77b7bf21f8b96db91caf4aea5a6c0bf1eb329a7491207f94cea12e2a632",
+    "preprocessed_sha256": "aeadf3630d5468d20231f807426cb5cd5975a0f8b05bf01fd1991579b7bf7f71",
+    "sha256": "466cae6ba0131d6a56607de771d27d552b4f74a2ca38aab04027e8c1ddd29ff0"
+  }
+}
